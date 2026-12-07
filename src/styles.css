@@ -1,1 +1,14 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  background: url("https://placehold.co/100x100/FFFFFF/EFEFEF/png?text=55571");
+}
+
+header{
+    background-color: rgb(92, 92, 255);
+    color: white;
+    padding: 10px;
+}
+footer{
+    background-color: rgb(89, 211, 89);
+    padding: 7px;
+    color: white;
+}

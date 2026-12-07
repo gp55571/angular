@@ -1,0 +1,35 @@
+ul {
+  font-size: 1.1rem;
+}
+
+li {
+  margin: 0.3rem 0;
+}
+
+a {
+  color: blue;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.delete {
+  margin-left: 0.3rem;
+  padding: 0.2rem 0.4rem;
+  color: red;
+  background: #fff;
+  border: 1px solid red;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete:hover {
+  color: #fff;
+  background: red;
+}
+
+.empty {
+  color: #777;
+}

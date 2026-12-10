@@ -1,0 +1,61 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.new-task {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.form-group {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 1.1rem;
+}
+
+.form-group input[type="text"] {
+  width: 300px;
+}
+
+.task {
+  display: grid;
+  grid-template-columns: 1fr 130px 60px;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border: 1px solid #000;
+  background: #fff;
+  font-size: 1.1rem;
+}
+
+.deadline span {
+  padding: 4px 6px;
+  border-radius: 8px;
+  background: orange;
+  font-size: 0.9rem;
+}
+
+.actions {
+  text-align: right;
+}
+
+.empty {
+  color: #666;
+}
+.task.completed {
+  border-color: #999;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.task.completed .deadline span {
+  background: #ffd27f;
+}
+.archive-bar {
+  text-align: right;
+}

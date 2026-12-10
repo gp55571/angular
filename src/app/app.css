@@ -1,0 +1,43 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 0 20px;
+  background: #333a87;
+  color: #e6e6fa;
+}
+
+header h1 {
+  margin: 20px 0;
+  font-size: 2.2rem;
+  font-weight: 800;
+}
+
+nav a {
+  margin-left: 20px;
+  color: #e6e6fa;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+nav a.active {
+  text-decoration: underline;
+}
+
+.router-outlet {
+  flex: 1;
+  padding: 20px;
+}
+
+footer {
+  padding: 10px 20px;
+  background: #00843f;
+  color: #fff;
+}
